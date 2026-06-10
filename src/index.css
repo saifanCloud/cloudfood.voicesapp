@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* Modern sleek custom scrollbar for better UI visibility in sandboxed previews */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.4); /* slate-400 */
+  border-radius: 9999px;
+  border: 1.5px solid transparent;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.65); /* slate-500 */
+}
+
